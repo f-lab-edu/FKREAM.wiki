@@ -1,1 +1,1 @@
-여기 올리시면 될것 같아요
+https://dbdiagram.io/d/640fe7d1296d97641d87abdd
