@@ -1,1 +1,1 @@
-![fkream-erd](https://user-images.githubusercontent.com/79684851/225836145-9ac9628f-3b11-4a45-99ae-4950dd46053a.png)
+![FKREAM Diagram (1)](https://user-images.githubusercontent.com/76461625/226078421-db17002e-883c-4776-9283-9a7437a12d55.png)
