@@ -47,6 +47,7 @@ CI/CD를 처음 진행해본 이유로, CI/CD 관련 레퍼런스가 가장 많�
 배포해야할 서버가 여러 개인 경우, jenkins 서버에서, 각각 모든 서버에게 빌드된 파일을 전송하는 설정을 해주어야 하는데, docker hub를 이용하면, 이미지로 빌드하고, 이미지를 docker hub에 올리는 설정만 해주면 되기 때문입니다.
 
 <img width="368" alt="Untitledㅂㅂ" src="https://github.com/f-lab-edu/FKREAM/assets/79684851/76b2490d-2e79-40ff-8474-b256b19c9392">
+
 ---
 
 ### 왜 NCP를 사용하였는가?
